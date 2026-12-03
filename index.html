@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ea580c">
+    <meta name="description" content="API destekli yemek tarifleri kataloğu">
+    <title>LezzetRehberi PWA</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="./icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./icons/icon-192.png">
+    <script src="./js/app.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>LezzetRehberi</h1>
+        <p>Akıllı Yemek Tarifleri Kataloğu</p>
+        <button id="installBtn" hidden>Uygulamayı Yükle</button>
+    </header>
+
+    <main class="container">
+        <div id="connectionStatus" class="status" role="status"></div>
+
+        <div class="search-area">
+            <input type="search" id="searchInput" aria-label="Tarif ara" placeholder="Tarif adı ara (örn: Pizza, Pasta)...">
+            <button id="refreshBtn">Yenile</button>
+        </div>
+
+        <p id="message" role="status">Tarifler yükleniyor...</p>
+
+        <section id="recipeList" class="recipe-grid"></section>
+
+        <section id="detailView" hidden>
+            <button id="backBtn">← Tariflere Dön</button>
+            <div id="recipeDetail"></div>
+        </section>
+    </main>
+
+    <footer>
+        LezzetRehberi | PWA Tarif Kataloğu
+    </footer>
+
+</body>
+</html>
